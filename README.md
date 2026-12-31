@@ -11,7 +11,7 @@
 1)  Within major 2025 holiday windows, how do arrival-delay distributions and cancellation rates differ across
     short, medium, and long-haul routes, and are the differences driven by specific delay categories?
 
-2) 
+2) Which airports have unusually high shares of short-, medium-, or long-haul scheduled departures during holidays, and how do these shares compare with nearby ordinary dates?
 
 3) 
 
