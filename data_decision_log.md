@@ -64,7 +64,7 @@ A combination was chosen using Industry-referenced thresholds and Data-driven th
 500-1250             33.4% / 48.6% / 18.0%
 
 
-Routes are made to be Undirected (NY-LA is the same as LA-NY)
+Routes are made to be Undirected (A-B is the same as B-A)
 
 Short-haul is over-represented in flights. 1.26× the proportional frequency. Short-haul routes are, on average, flown more often per route
 
