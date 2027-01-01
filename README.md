@@ -15,4 +15,4 @@
 
 3) 
 
-4) 
+4) How stable are these route-mix and taxi-out patterns across the year, and which airports show the largest holiday-vs-non-holiday shifts or unusual outlier days?
