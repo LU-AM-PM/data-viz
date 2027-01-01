@@ -1652,6 +1652,24 @@ wheels = [
 ]
 
 [[package]]
+name = "scikit-posthocs"
+version = "0.20.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "matplotlib" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "pandas" },
+    { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "seaborn" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/47/2d/a1d50f1c3e5db066ef23838cadb498c0b7e0d9fb45bc6ab16206983152a8/scikit_posthocs-0.20.0.tar.gz", hash = "sha256:ce054366db6433fc342c302d6e8813728184f39db283f0e0ab76b24411035094", size = 58445, upload-time = "2026-12-20T12:50:51.819Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/60/cc/dbd35005021429003d55771c4e158de51e0fba4673db0e42f8c0ff7020b3/scikit_posthocs-0.20.0-py3-none-any.whl", hash = "sha256:24841ce6769408ee3e16c6e66cb1a40e0f5da845c74854e2b48a120c46978765", size = 54676, upload-time = "2026-12-20T12:50:50.696Z" },
+]
+
+[[package]]
 name = "scipy"
 version = "1.17.1"
 source = { registry = "https://pypi.org/simple" }
@@ -2041,6 +2059,7 @@ dependencies = [
     { name = "plotnine" },
     { name = "pooch" },
     { name = "pyarrow" },
+    { name = "scikit-posthocs" },
     { name = "scipy", version = "1.17.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "seaborn" },
@@ -2060,6 +2079,7 @@ requires-dist = [
     { name = "plotnine", specifier = ">=0.15.9" },
     { name = "pooch", specifier = ">=1.9.0" },
     { name = "pyarrow", specifier = ">=27.0.0" },
+    { name = "scikit-posthocs", specifier = ">=0.20.0" },
     { name = "scipy", specifier = ">=1.17.1" },
     { name = "seaborn", specifier = ">=0.13.2" },
     { name = "tqdm", specifier = ">=4.70.2" },
